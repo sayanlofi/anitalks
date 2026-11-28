@@ -96,19 +96,11 @@
 - **npm** or **yarn**
 - A **Firebase Project** with *Authentication*, *Firestore*, and *Storage* enabled
 
-### 2. Clone & Install
 
-```bash
-# Clone the repository
-git clone [https://github.com/sayanshin/anitalks.git](https://github.com/sayanshin/anitalks.git)
 
-# Navigate into the app directory
-cd anitalks/AniTalks
 
-# Install dependencies
-npm install
 
-🗺️ Roadmap
+### 2. 🗺️ Roadmap
 [x] Core UI & dark anime-inspired theme
 
 [x] Firebase Authentication & Firestore security rules
@@ -125,7 +117,7 @@ npm install
 
 [ ] Real-time notifications & admin moderation panel
 
-🤝 Contributing
+### 🤝 Contributing
 Contributions, bug reports, and feature ideas are always welcome!
 
 Fork the repository
@@ -138,12 +130,12 @@ Push to the branch ( git push origin feature/amazing-feature)
 
 Open a Pull Request
 
-📄 License & Security
+### 📄 License & Security
 Licensed under theMIT License.
 
 Found a security issue? Check ourSecurity Policyto report it responsibly.
 
-💜 Built bySayan Chatterjee
+### 💜 Built by Sayan Chatterjee
 One community. Countless fandoms. Infinite conversations.
 
 If you enjoy AniTalks, drop a ⭐ on the repository!
