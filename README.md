@@ -96,46 +96,100 @@
 - **npm** or **yarn**
 - A **Firebase Project** with *Authentication*, *Firestore*, and *Storage* enabled
 
+### 2. Clone & Install
 
+```bash
+# Clone the repository
+git clone [https://github.com/sayanshin/anitalks.git](https://github.com/sayanshin/anitalks.git)
 
+# Navigate into the app directory
+cd anitalks/AniTalks
 
+# Install dependencies
+npm install
+```
 
-### 2. 🗺️ Roadmap
-[x] Core UI & dark anime-inspired theme
+### 3. Configure Environment Variables
 
-[x] Firebase Authentication & Firestore security rules
+Create a `.env.local` file inside `AniTalks/` and add your Firebase keys:
 
-[x] Live deployment on Vercel ( anitalks.vercel.app)
+```env
+NEXT_PUBLIC_FIREBASE_API_KEY=your_api_key
+NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=your_project.firebaseapp.com
+NEXT_PUBLIC_FIREBASE_PROJECT_ID=your_project_id
+NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=your_project.appspot.com
+NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=your_sender_id
+NEXT_PUBLIC_FIREBASE_APP_ID=your_app_id
+```
 
-[ ] Custom user profiles, badges & favorite showcases
+### 4. Run Locally
 
-[ ] Community board with rich media & nested replies
+```bash
+npm run dev
+```
 
-[ ] Interactive character matchups & live polls
+Visit **`http://localhost:3000`** in your browser.
 
-[ ] Shareable anime/game tier list builder
+</details>
 
-[ ] Real-time notifications & admin moderation panel
+---
 
-### 🤝 Contributing
+## 📂 Project Structure
+
+```text
+anitalks/
+├── AniTalks/                 # Main Next.js application
+│   ├── public/               # Static assets, logo-mark.png, Home.png
+│   ├── src/                  # Pages, components, hooks, Firebase config
+│   ├── firestore.rules       # Database security rules
+│   └── package.json          # Project dependencies & scripts
+├── LICENSE                   # MIT License
+├── README.md                 # Project documentation
+└── SECURITY.md               # Vulnerability reporting policy
+```
+
+---
+
+## 🗺️ Roadmap
+
+- [x] Core UI & dark anime-inspired theme
+- [x] Firebase Authentication & Firestore security rules
+- [x] Live deployment on Vercel (`anitalks.vercel.app`)
+- [ ] Custom user profiles, badges & favorite showcases
+- [ ] Community board with rich media & nested replies
+- [ ] Interactive character matchups & live polls
+- [ ] Shareable anime/game tier list builder
+- [ ] Real-time notifications & admin moderation panel
+
+---
+
+## 🤝 Contributing
+
 Contributions, bug reports, and feature ideas are always welcome!
 
-Fork the repository
+1. **Fork** the repository
+2. **Create** your feature branch (`git checkout -b feature/amazing-feature`)
+3. **Commit** your changes (`git commit -m "feat: add amazing feature"`)
+4. **Push** to the branch (`git push origin feature/amazing-feature`)
+5. **Open** a Pull Request
 
-Create your feature branch ( git checkout -b feature/amazing-feature)
+---
 
-Commit your changes ( git commit -m "feat: add amazing feature")
+## 📄 License & Security
 
-Push to the branch ( git push origin feature/amazing-feature)
+- Licensed under the [**MIT License**](LICENSE).
+- Found a security issue? Check our [**Security Policy**](SECURITY.md) to report it responsibly.
 
-Open a Pull Request
+---
 
-### 📄 License & Security
-Licensed under theMIT License.
+<div align="center">
 
-Found a security issue? Check ourSecurity Policyto report it responsibly.
+### 💜 Built by [Sayan Chatterjee](https://x.com/sayanshin)
 
-### 💜 Built by Sayan Chatterjee
-One community. Countless fandoms. Infinite conversations.
+*One community. Countless fandoms. Infinite conversations.*
 
-If you enjoy AniTalks, drop a ⭐ on the repository!
+**If you enjoy AniTalks, drop a ⭐ on the repository!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:6366F1,100:06B6D4&height=100&section=footer" width="100%" />
+
+</div>
