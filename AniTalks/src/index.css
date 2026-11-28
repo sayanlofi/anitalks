@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-base-950: #060609;
+  --color-base-900: #0a0a12;
+  --color-base-850: #0e0e18;
+  --color-base-800: #12121d;
+  --color-base-750: #171725;
+  --color-base-700: #1c1c2c;
+  --color-base-600: #26263a;
+  --color-base-500: #34344a;
+
+  --color-ink-50: #f5f5ff;
+  --color-ink-100: #e4e4f5;
+  --color-ink-300: #adadcf;
+  --color-ink-400: #8585a8;
+  --color-ink-500: #6b6b8c;
+
+  --color-violet-glow: #8b5cf6;
+  --color-blue-glow: #3b82f6;
+  --color-pink-glow: #ec4899;
+  --color-cyan-glow: #22d3ee;
+
+  --color-brand-400: #a78bfa;
+  --color-brand-500: #8b5cf6;
+  --color-brand-600: #7c3aed;
+
+  --shadow-glow-violet: 0 0 0 1px rgba(139,92,246,0.25), 0 8px 30px -8px rgba(139,92,246,0.45);
+  --shadow-glow-blue: 0 0 0 1px rgba(59,130,246,0.25), 0 8px 30px -8px rgba(59,130,246,0.45);
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background: radial-gradient(ellipse 80% 60% at 20% -10%, rgba(139,92,246,0.18), transparent 60%),
+    radial-gradient(ellipse 70% 50% at 100% 0%, rgba(59,130,246,0.14), transparent 55%),
+    #07070c;
+  color: #ededf7;
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}
+
+* {
+  scrollbar-color: #35354e #0e0e18;
+  scrollbar-width: thin;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2a40;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3a3a58;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.text-gradient-brand {
+  background-image: linear-gradient(90deg, #a78bfa, #60a5fa, #22d3ee);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-surface-glass {
+  background: linear-gradient(180deg, rgba(23,23,37,0.9), rgba(14,14,24,0.85));
+  backdrop-filter: blur(16px);
+}
+
+.spoiler-mask {
+  backdrop-filter: blur(10px);
+  background: rgba(10,10,18,0.72);
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+.animate-shimmer {
+  background-size: 200% 100%;
+  animation: shimmer 1.8s ease-in-out infinite;
+}
