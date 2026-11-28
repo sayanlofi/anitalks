@@ -171,34 +171,14 @@ cd AniTalks
 npm install
 ```
 
-### 4. Configure Firebase
 
-Create a Firebase project and enable the required services:
-
-- Authentication
-- Cloud Firestore
-- Firebase Storage
-
-Create a `.env.local` file in the root directory and add your Firebase configuration.
-
-```env
-NEXT_PUBLIC_FIREBASE_API_KEY=
-NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=
-NEXT_PUBLIC_FIREBASE_PROJECT_ID=
-NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=
-NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=
-NEXT_PUBLIC_FIREBASE_APP_ID=
-```
-
-Add any additional server-side credentials required by your implementation. Never commit private credentials or service-account keys.
-
-### 5. Start the development server
+### 4 . Start the development server
 
 ```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Open https://anitalks.vercel.app/ in your browser.
 
 ## 🗺️ Development Roadmap
 
