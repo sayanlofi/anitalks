@@ -72,13 +72,11 @@ Whether you're a veteran otaku, a casual viewer, a manga reader or a hardcore ga
 
 ## 📸 Screenshots
 
-> Add screenshots of your app here. Save images in `public/assets/screenshots/` and update the paths below.
-
 <div align="center">
 
 | Home | Community Board |
 |:---:|:---:|
-| ![Home](public/assets/screenshots/home.png) | ![Community](public/assets/screenshots/community.png) |
+| ![Home](AniTalks/public/uploads/Home.png) | ![Community](public/assets/screenshots/community.png) |
 
 | Profile | Character Matchup |
 |:---:|:---:|
