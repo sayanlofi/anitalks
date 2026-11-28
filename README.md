@@ -107,3 +107,43 @@ cd anitalks/AniTalks
 
 # Install dependencies
 npm install
+
+🗺️ Roadmap
+[x] Core UI & dark anime-inspired theme
+
+[x] Firebase Authentication & Firestore security rules
+
+[x] Live deployment on Vercel ( anitalks.vercel.app)
+
+[ ] Custom user profiles, badges & favorite showcases
+
+[ ] Community board with rich media & nested replies
+
+[ ] Interactive character matchups & live polls
+
+[ ] Shareable anime/game tier list builder
+
+[ ] Real-time notifications & admin moderation panel
+
+🤝 Contributing
+Contributions, bug reports, and feature ideas are always welcome!
+
+Fork the repository
+
+Create your feature branch ( git checkout -b feature/amazing-feature)
+
+Commit your changes ( git commit -m "feat: add amazing feature")
+
+Push to the branch ( git push origin feature/amazing-feature)
+
+Open a Pull Request
+
+📄 License & Security
+Licensed under theMIT License.
+
+Found a security issue? Check ourSecurity Policyto report it responsibly.
+
+💜 Built bySayan Chatterjee
+One community. Countless fandoms. Infinite conversations.
+
+If you enjoy AniTalks, drop a ⭐ on the repository!
