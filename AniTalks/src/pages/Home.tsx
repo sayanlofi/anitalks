@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Rocket, Compass, TrendingUp, ArrowRight } from 'lucide-react';
-import heroBg from '../uploads/luffy.jpeg';
+import heroBg from '../assets/luffy.jpeg';
 import { Card } from '../components/ui/Card';
 import Button from '../components/ui/Button';
 import Badge from '../components/ui/Badge';
